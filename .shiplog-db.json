@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "name": "ShipLog Demo"
+    },
+    {
+      "id": "p2",
+      "name": "Learning React 19"
+    }
+  ],
+  "issues": [],
+  "comments": []
+}
